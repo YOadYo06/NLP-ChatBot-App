@@ -1,0 +1,82 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": ["hi", "hello", "hey", "good morning", "good evening", "hiya", "what's up"],
+    "responses": [
+      "Hello! How can I help you today?",
+      "Hi there! What can I do for you?",
+      "Hey! Ask me anything about bookings, rooms, or payments."
+    ]
+  },
+  {
+    "tag": "goodbye",
+    "patterns": ["bye", "goodbye", "see you", "see you later", "talk later", "exit", "quit"],
+    "responses": ["Goodbye! Have a great day.", "See you soon!", "Bye! Come back if you need anything."]
+  },
+  {
+    "tag": "thanks",
+    "patterns": ["thanks", "thank you", "appreciate it", "thanks a lot", "cheers"],
+    "responses": ["You're welcome!", "Happy to help!", "Anytime!"]
+  },
+  {
+    "tag": "booking_help",
+    "patterns": [
+      "how do i book a room",
+      "how can i make a reservation",
+      "i want to reserve a hotel room",
+      "book a room for me",
+      "how to reserve"
+    ],
+    "responses": [
+      "You can book a room from the Reservations page by selecting a room category, dates, and confirming payment.",
+      "To book, choose your dates and room type, then submit your reservation - it's that simple."
+    ]
+  },
+  {
+    "tag": "cancel_help",
+    "patterns": [
+      "how do i cancel my booking",
+      "cancel my reservation",
+      "i want to cancel",
+      "how to cancel a room"
+    ],
+    "responses": [
+      "You can cancel a reservation anytime from your bookings list using the Cancel button.",
+      "To cancel, go to My Reservations and select Cancel next to the booking you want removed."
+    ]
+  },
+  {
+    "tag": "room_types",
+    "patterns": [
+      "what room types do you have",
+      "what categories of rooms are available",
+      "tell me about room categories",
+      "do you have suites",
+      "what is a deluxe room"
+    ],
+    "responses": [
+      "We offer Standard, Deluxe, and Suite rooms, each with different pricing and amenities.",
+      "Our room categories are Standard, Deluxe, and Suite - Suites include the most space and premium amenities."
+    ]
+  },
+  {
+    "tag": "payment",
+    "patterns": [
+      "how do i pay",
+      "what payment methods are accepted",
+      "is payment secure",
+      "how does payment work"
+    ],
+    "responses": [
+      "Payment is processed automatically when you confirm a booking, and you'll receive a payment reference.",
+      "We simulate secure payment processing and generate a unique payment reference for every booking."
+    ]
+  },
+  {
+    "tag": "fallback_prompt",
+    "patterns": ["help", "what can you do", "what do you do"],
+    "responses": [
+      "I can help you with booking rooms, cancelling reservations, explaining room types, and answering payment questions."
+    ]
+  }
+]
